@@ -1,8 +1,8 @@
 class Flimmaker < Formula
   desc "Create classic Macintosh FLIM movies from modern video files"
   homepage "https://github.com/fstark/macflim"
-  url "https://github.com/fstark/macflim/releases/download/v2.0.19/macflim-v2.0.19.tar.gz"
-  sha256 "997bc3cf0f252c4d61351c6cbb8868d13043f32517266af9d085df277f228cdd"
+  url "https://github.com/fstark/macflim/releases/download/v2.0.20/macflim-v2.0.20.tar.gz"
+  sha256 "7de0206f35b3fd0612b6a27e97aa5336ada4805daed58f81012dee4f28898fb7"
   license "MIT"
 
   depends_on "gcc@14" => :build
